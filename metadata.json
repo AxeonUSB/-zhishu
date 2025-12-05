@@ -1,0 +1,5 @@
+{
+  "name": "The Digital Book of Answers",
+  "description": "An interactive digital version of the classic Book of Answers. Ask a question, click the book, and receive a cryptic answer to guide your thoughts, powered by Gemini.",
+  "requestFramePermissions": []
+}
